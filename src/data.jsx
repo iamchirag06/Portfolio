@@ -23,7 +23,7 @@ export const personalData = {
   links: {
     github: "https://github.com/iamchirag06",
     linkedin: "https://www.linkedin.com/in/iamchirag06",
-    email: "mailto:your.email@example.com",
+    email: "mailto:singhchirag494@gmail.com",
     resume: "/Resume_ChiragSingh.pdf",
   },
 };
