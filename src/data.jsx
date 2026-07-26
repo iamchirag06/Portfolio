@@ -18,7 +18,7 @@ export const personalData = {
   role: " Java Full Stack Developer",
   education: "B.Tech CSE (2023-2027)",
   location: "Faridabad, India",
-  bio: "Computer Science student passionate about backend architecture and system design.",
+  bio: "Computer Science Student passionate about Backend architecture and System design.",
   resume: " ",
   links: {
     github: "https://github.com/iamchirag06",
@@ -75,6 +75,20 @@ export const experience = [
 ];
 
 export const projects = [
+   {
+    title: "Educational ERP Backend",
+    desc: "Scalable ERP backend built with Spring Boot, offering secure and modular RESTful APIs for core enterprise operations and data management.",
+    tech: ["Spring Boot", "RESTful APIs", "PostgreSQL", "Java", "Maven"],
+    github: "https://github.com/iamchirag06/ERP-Backend",
+    live: "https://erp-backend-x4eh.onrender.com/scalar",
+    features: [
+      "Modular ERP backend with Spring Boot and layered architecture",
+      "Role-based authentication and authorization for secure access",
+      "RESTful APIs for core ERP modules like users, inventory, and operations",
+      "PostgreSQL integration for persistent business data management",
+      "Robust request validation, exception handling, and clear HTTP status responses",
+    ],
+  },
   {
     title: "AttendancePro",
     desc: "Modern attendance management system with a polished React frontend and a scalable Spring Boot backend delivering clean RESTful APIs.",
