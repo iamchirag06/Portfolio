@@ -50,7 +50,7 @@ export const experience = [
       "Leading a technical community of 300+ students, organizing coding competitions, workshops, and hackathons to foster technical skill development",
       "Coordinating with team members to plan and execute technical events, improving student engagement by 40% ",
       "Mentoring  junior  students  in  Java  programming,  DSA,  and  web  development,  conducting  weekly  study  sessions",
-      "Managing  technical  resources  and  collaborating  with  faculty  to  align  club  activities  with  curriculum  goals",
+      "Managing  technical  resources  and  collaborating  with  faculty  to align club activities with curriculum goals",
     ],
     tech: ["Leadership", "Management", "Decision Making", "Events", "Speaker"],
   },
@@ -104,7 +104,7 @@ export const projects = [
       "Geospatial burn-risk zones, 3-way escrow settlement simulation, and CO₂ abatement tracking",
     ],
   },
-   {
+  {
     title: "Educational ERP Backend",
     desc: "Scalable ERP backend built with Spring Boot, offering secure and modular RESTful APIs for core enterprise operations and data management.",
     tech: ["Spring Boot", "RESTful APIs", "PostgreSQL", "Java", "Maven"],
@@ -123,7 +123,7 @@ export const projects = [
     desc: "Modern attendance management system with a polished React frontend and a scalable Spring Boot backend delivering clean RESTful APIs.",
     tech: ["Spring Boot", "React", "NeonDB", "Docker", "Clerk"],
     github: "https://github.com/iamchirag06/attendance-frontend",
-    live: "https://attendance-pro-06.vercel.app/", // Add your live demo URL here
+    live: "https://attendance-pro-06.vercel.app/",
     features: [
       "Smart dashboard with real-time averages and target goals",
       "One-click attendance (Present/Absent) with Undo",
@@ -158,5 +158,32 @@ export const projects = [
       "Active status display (e.g., 'Active Now')",
       "Iconic UI elements for video call, voice call, and more options (placeholders)",
     ],
+  },
+];
+
+export const certificates = [
+  {
+    title: "Training and Development",
+    issuer: "NPTEL",
+    date: "Jan–Apr 2024",
+    file: "/certificates/nptel-training-development-2024.pdf",
+  },
+  {
+    title: "Conservation Geography",
+    issuer: "NPTEL",
+    date: "Jul–Oct 2024",
+    file: "/certificates/nptel-conservation-geography-2024.pdf",
+  },
+  {
+    title: "Leadership and Team Effectiveness",
+    issuer: "NPTEL",
+    date: "Jan–Apr 2026",
+    file: "/certificates/nptel-leadership-team-effectiveness-2026.pdf",
+  },
+  {
+    title: "Psychology of Learning",
+    issuer: "NPTEL",
+    date: "Jul–Oct 2026",
+    file: "/certificates/nptel-psychology-learning-2026.pdf",
   },
 ];
