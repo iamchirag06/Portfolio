@@ -24,7 +24,7 @@ export const personalData = {
     github: "https://github.com/iamchirag06",
     linkedin: "https://www.linkedin.com/in/iamchirag06",
     email: "mailto:singhchirag494@gmail.com",
-    resume: "/Resume_ChiragSingh.pdf",
+    resume: "/Resume_Chirag_Singh.pdf",
   },
 };
 
@@ -75,6 +75,35 @@ export const experience = [
 ];
 
 export const projects = [
+  {
+    title: "ScholarPilot",
+    desc: "AI-powered scholarship discovery, semantic matching, and automated ingestion ecosystem designed for Indian students. Crawls scattered government and private portals, extracts scholarship data using TinyFish AI, summarizes complex eligibility rules, and matches students to the financial aid they deserve.",
+    tech: ["React 19", "TypeScript", "Spring Boot 3", "Java 21", "Go", "Python", "FastAPI", "PostgreSQL", "Redis", "Qdrant", "TinyFish AI"],
+    github: "https://github.com/iamchirag06/ScholarPilot",
+    live: "https://scholar-pilot-28zs.vercel.app/",
+    features: [
+      "AI-powered scholarship discovery and semantic matching ecosystem for Indian students",
+      "Crawls scattered government/private portals and extracts scholarship data using TinyFish AI",
+      "Summarizes complex eligibility rules into plain-English two-sentence summaries",
+      "Deterministic hard-rule matching plus AI-driven semantic ranking for personalized recommendations",
+      "Real-time crawling progress tracking with Redis-backed asynchronous job queue",
+      "Polyglot microservice architecture: React 19 frontend, Java Spring Boot 3 backend, Go crawler, Python FastAPI AI engine",
+    ],
+  },
+  {
+    title: "Straw2Cash",
+    desc: "Straw2Cash connects farmers, balers, and industrial buyers through an AI-powered crop-residue marketplace, helping farmers earn from agricultural waste, improve residue management, and reduce stubble burning through technology.",
+    tech: ["React 19", "TypeScript", "Go", "Java", "Python", "FastAPI", "PostgreSQL", "DynamoDB", "Cedar", "AWS", "Tailwind CSS", "Vite"],
+    github: "https://github.com/DAbharat/Straw2Cash",
+    features: [
+      "AI-powered crop-residue marketplace connecting farmers, balers, and industrial buyers",
+      "ICAR/PAU-based agronomic residue estimation and NASA FIRMS satellite fire intelligence",
+      "Multilingual AI assistant (Hindi, Punjabi, English) via Strands Agents and Amazon Bedrock",
+      "Polyglot microservices: React 19 frontend, Go marketplace, Java rules/contracts, Python AI",
+      "Cedar policy-based authorization with role-based access control",
+      "Geospatial burn-risk zones, 3-way escrow settlement simulation, and CO₂ abatement tracking",
+    ],
+  },
    {
     title: "Educational ERP Backend",
     desc: "Scalable ERP backend built with Spring Boot, offering secure and modular RESTful APIs for core enterprise operations and data management.",

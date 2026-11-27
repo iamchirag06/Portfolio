@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { personalData, skills, projects, experience } from "./data";
+import { personalData, skills, projects, experience, certificates } from "./data";
 import "./styles/animations.css";
 import {
   Github,
@@ -11,6 +11,7 @@ import {
   ChevronRight,
   Sparkles,
   FolderGit2,
+  Award,
   Menu,
   X,
 } from "lucide-react";
@@ -51,6 +52,9 @@ function App() {
             </a>
             <a href="#projects" className="hover:text-blue-400 transition">
               Projects
+            </a>
+            <a href="#certificates" className="hover:text-blue-400 transition">
+              Certificates
             </a>
             <a
               href={personalData.links.email}
@@ -94,6 +98,13 @@ function App() {
                 onClick={closeMenu}
               >
                 Projects
+              </a>
+              <a
+                href="#certificates"
+                className="hover:text-blue-400 transition py-2"
+                onClick={closeMenu}
+              >
+                Certificates
               </a>
               <a
                 href={personalData.links.email}
@@ -333,6 +344,65 @@ const developer = {
                 >
                   <ExternalLink size={16} />
                   Live Demo
+                </a>
+              )}
+            </div>
+          ))}
+        </div>
+      </section>
+      {/* Certificates Section */}
+      <section id="certificates" className="py-16 sm:py-20 px-4 sm:px-6 max-w-6xl mx-auto">
+        <h2 className="text-3xl sm:text-4xl font-bold mb-8 sm:mb-12 animate-fade-in-up">
+          <span className="text-blue-400">#</span> Certificates
+        </h2>
+
+        <div className="grid sm:grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+          {certificates.map((cert, index) => (
+            <div
+              key={index}
+              className="bg-gray-900 border border-gray-800 rounded-xl p-4 sm:p-6 hover:border-blue-500 hover:scale-[1.02] transition-all duration-300 group animate-fade-in-up"
+              style={{ animationDelay: `${index * 0.15}s` }}
+            >
+              <div className="flex justify-between items-start mb-4">
+                <div className="text-blue-400 text-3xl">
+                  <Award size={32} />
+                </div>
+                {cert.file && (
+                  <a
+                    href={cert.file}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-gray-400 hover:text-blue-400 transition"
+                    title="View Certificate"
+                  >
+                    <ExternalLink size={20} />
+                  </a>
+                )}
+              </div>
+
+              <h3 className="text-xl sm:text-2xl font-bold mb-2 group-hover:text-blue-400 transition">
+                {cert.title}
+              </h3>
+
+              <p className="text-gray-300 mb-3 sm:mb-4 text-sm sm:text-base">
+                {cert.issuer}
+              </p>
+
+              <div className="flex items-center gap-2 text-sm text-gray-400">
+                <span className="bg-blue-900/30 text-blue-400 px-3 py-1 rounded-full">
+                  {cert.date}
+                </span>
+              </div>
+
+              {cert.file && (
+                <a
+                  href={cert.file}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-blue-400 hover:text-blue-300 text-sm font-medium mt-4"
+                >
+                  <ExternalLink size={16} />
+                  View Certificate
                 </a>
               )}
             </div>
